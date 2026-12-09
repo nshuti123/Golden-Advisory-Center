@@ -27,7 +27,8 @@ svg.i{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.6;stro
 .bar a{text-decoration:none}.bar a:hover{color:var(--brass-l)}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--ink);color:var(--onink)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:16px}
-.brand{display:flex;align-items:center;gap:13px;text-decoration:none}
+.brand{display:flex;align-items:center;text-decoration:none}
+.brand-logo{display:block;width:210px;height:58px;object-fit:contain;object-position:left center}
 .mark{width:46px;height:46px;flex:none}
 .brand b{display:block;font:600 22px/1.05 Newsreader,Georgia,serif;letter-spacing:.01em}
 .brand small{display:block;font-size:12.5px;color:var(--brass-l);margin-top:3px}
@@ -106,6 +107,7 @@ footer h4{font:600 19px Newsreader,Georgia,serif;color:#fff;margin:0 0 14px}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
 footer a{text-decoration:none}footer a:hover{color:var(--brass-l)}
 footer .brand b{color:#fff}
+footer .brand-logo{width:240px;height:66px}
 footer p{margin:16px 0 0;max-width:38ch}
 .wa{display:inline-block;margin-top:16px;border:1px solid var(--brass);color:var(--brass-l);padding:10px 18px;border-radius:6px;font-weight:600}
 .copy{margin-top:52px;border-top:1px solid rgba(255,255,255,.1);padding:20px 0;font-size:14px}
@@ -149,8 +151,7 @@ nav a.cta{margin:10px 0 0;text-align:center}
 
 <header><div class="wrap">
 <a class="brand" href="#top" aria-label="Golden Advisory Center, home">
-<svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5" fill="none" stroke="#b8903f" stroke-width="1.5"/><path d="M24 9v30M13 15h22M13 15l-4 9a4.5 4.5 0 0 0 8 0zM35 15l-4 9a4.5 4.5 0 0 0 8 0zM17 39h14" fill="none" stroke="#d9b565" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-<span><b>Golden Advisory Center</b><small>Legal solutions. Legal protection.</small></span></a>
+<img class="brand-logo" src="assets/golden-advisory-logo.jpeg" alt="Golden Advisory Center"></a>
 <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
 <nav id="nav" aria-label="Main"><ul>
 <li><a href="#about">About us</a></li><li><a href="#services">Services</a></li><li><a href="#insights">Legal insights</a></li><li><a href="#contact" class="cta">Contact us</a></li></ul></nav>
@@ -233,7 +234,7 @@ nav a.cta{margin:10px 0 0;text-align:center}
 </main>
 
 <footer><div class="wrap"><div class="cols">
-<div><div class="brand"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5" fill="none" stroke="#b8903f" stroke-width="1.5"/><path d="M24 9v30M13 15h22M13 15l-4 9a4.5 4.5 0 0 0 8 0zM35 15l-4 9a4.5 4.5 0 0 0 8 0zM17 39h14" fill="none" stroke="#d9b565" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Golden Advisory Center</b></span></div>
+<div><div class="brand"><img class="brand-logo" src="assets/golden-advisory-logo.jpeg" alt="Golden Advisory Center"></div>
 <p>We provide legal solutions. You enjoy legal protection.</p><a class="wa" href="https://wa.me/250788123456">Chat with us on WhatsApp</a></div>
 <div><h4>Quick links</h4><ul><li><a href="#about">About us</a></li><li><a href="#services">Services</a></li><li><a href="#insights">Legal insights</a></li><li><a href="#contact">Contact us</a></li></ul></div>
 <div><h4>Our services</h4><ul><li>Legal consultancy</li><li>Contract management</li><li>HR management</li><li>Payroll and tax</li><li>Notary services</li></ul></div>
